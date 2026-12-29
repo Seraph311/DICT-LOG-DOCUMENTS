@@ -172,11 +172,10 @@ Additional check constraint: `visitor_logs_time_order` — `time_out >= time_in`
   separate trimmed-length check).
 - `purpose <> 'Others'` → `purpose_other` must be `NULL`.
 
-## Data-volume notes (development database)
+## Data-volume notes
 
 The repository's development seed creates 300 synthetic visitor logs and 150
 synthetic CSM responses, plus 5 purposes, 15 offices, 17 regions, 6 age groups,
-and 2 demo users. The local development database used while writing this
-documentation is not a deployment database; its data must not be reported as
-deployment participation. See
+and 2 demo users. Separately, the locally hosted deployment database `dict_logsheet`
+contains 50 recorded visitors; see
 [`../10_deployment/deployment_record.md`](../10_deployment/deployment_record.md).

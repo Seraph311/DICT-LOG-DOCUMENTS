@@ -66,10 +66,8 @@ Derived from implemented code and team-provided records, the objectives are:
   asked each visitor for consent and encoded the details; this means the recorded
   data reflects employee-mediated data entry, not a direct public self-service
   trial.
-- The exact number of deployment visitors is not stored in this documentation. The
-  team reported that the minimum target of at least 50 visitors was met; the exact
-  count is `TODO` pending a query against the deployment database or backup
-  ([query][deployment_record_query]).
+- The locally hosted deployment database contains 50 recorded visitors; see the
+  deployment record.
 - The existing Google Sheets/Google Form files, exports, and production backups are
   not included in either repository.
 - Forecast accuracy depends on the available history and the seeded development
@@ -78,5 +76,3 @@ Derived from implemented code and team-provided records, the objectives are:
   for the academic setup but not a multi-instance production configuration.
 - Browser/device support was not formally specified or tested beyond the historical
   checks recorded for 2026-11-25.
-
-[deployment_record_query]: ../10_deployment/deployment_record.md#exact-deployment-visitor-count

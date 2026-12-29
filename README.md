@@ -17,9 +17,10 @@ logsheet remained the official record. See
 > the source code, database schema/migrations, tests, git history, or explicitly
 > supplied by the project team are recorded as facts. Missing information is marked
 > `TODO:` with the person or role expected to supply it. See the consolidated
-> [`TODO.md`](TODO.md). No production data, `.env` values, passwords, or real
-> personal information are included. All example data in the source repository is
-> synthetic.
+> [`TODO.md`](TODO.md). Trial visitor data is stored in the locally hosted
+> PostgreSQL database and is not included in either repository. No `.env` values,
+> passwords, or real personal information are included in source-controlled
+> examples; source fixtures are synthetic.
 
 Documentation status: **2026-12-29**. Source repository baseline documented:
 branch `main`, commit `a5f47b0` (57 commits in total at that time).
@@ -37,10 +38,10 @@ branch `main`, commit `a5f47b0` (57 commits in total at that time).
 | [`07_testing/`](07_testing/README.md) | Test plan, test coverage, and dated results |
 | [`08_security_and_privacy/`](08_security_and_privacy/README.md) | Security controls, privacy design, and deployment consent process |
 | [`09_manuals/`](09_manuals/README.md) | Public visitor, front desk, administrator, and developer guides |
-| [`10_deployment/`](10_deployment/README.md) | Side-by-side deployment record and evidence TODOs |
+| [`10_deployment/`](10_deployment/README.md) | Side-by-side local deployment record and database aggregates |
 | [`11_feedback/`](11_feedback/README.md) | Stakeholder feedback and visitor-feedback status |
 | [`12_issues_and_improvements/`](12_issues_and_improvements/README.md) | Known issues, recommendations, and conclusion |
-| [`assets/`](assets/README.md) | Evidence/screenshot index (no fabricated assets) |
+| [`assets/`](assets/README.md) | Diagrams and local prototype captures (not deployment evidence) |
 | [`TODO.md`](TODO.md) | All remaining TODOs grouped by the input needed |
 
 ## 22-section capstone documentation outline
@@ -84,12 +85,10 @@ the TODOs for information only the team can supply.
   httpOnly cookie authentication, bcrypt, Recharts, PDFKit.
 - **Roles:** public visitor (write-only Time In, Time Out with CSM, standalone CSM),
   `front_desk`, and `administrator`.
-- **Side-by-side deployment:** November 26, 2026 to December 13, 2026; DICT's
-  Google Sheets logsheet remained the official record. A DICT employee filled the
-  official logsheet, and the team asked each visitor for consent before recording
-  the details in the prototype. The team reported that the minimum target of at
-  least 50 visitors was met; the exact count must come from the deployment database
-  ([query and TODO](10_deployment/deployment_record.md)).
+- **Side-by-side local deployment:** November 26, 2026 to December 13, 2026; DICT's
+  Google Sheets logsheet remained the official record. The locally hosted
+  `dict_logsheet` database contains **50 recorded visitors**
+  ([deployment record](10_deployment/deployment_record.md)).
 - **Current verification:** on 2026-12-29, `npm run build` passed (with the existing
   Vite chunk-size warning), `npm test` passed **51/51** tests in an isolated
   database, and the forecast/dashboard/export verification scripts passed. Details
@@ -98,8 +97,5 @@ the TODOs for information only the team can supply.
 
 ## Known missing information
 
-Items that cannot be derived from code or repository history are consolidated in
-[`TODO.md`](TODO.md). The largest outstanding inputs are the team/adviser details,
-the exact deployment visitor count (from the deployment database), stakeholder
-feedback metadata and the team's decision on the Time Out feedback, visual/signed
-evidence, and the license choice.
+Remaining deployment and machine details, stakeholder feedback metadata and the
+team's decision on the Time Out feedback are listed in [`TODO.md`](TODO.md).

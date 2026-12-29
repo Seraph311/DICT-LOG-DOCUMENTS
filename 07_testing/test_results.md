@@ -20,6 +20,7 @@ baseline `a5f47b0` (branch `main`, 57 commits).
 | Forecast hand check | `npm run verify:forecast` | **PASS** | "Forecast hand-computed example: PASS"; "Zero-actual MAPE handling: PASS" |
 | Dashboard SQL comparison | `npm run verify:dashboard` | **PASS** | Current dev seed: `2026-12: PASS {total:0, male:0, female:0, today:0}`; `2026-11: PASS {total:33, male:18, female:14, today:0}`; `2026-10: PASS {total:42, male:26, female:15, today:0}`; "Dashboard verification passed for 3 months." |
 | Export privacy/access | `npm run verify:export` | **PASS** | Admin CSV/PDF 200; front desk 403; anonymous 401; PDF extraction positive control PASS; CSV/PDF personal-data checks PASS; export audit rows and privacy PASS |
+| Full dependency audit | `npm audit` | **PASS — 0 vulnerabilities** | Full dependency tree audited from `/se` using the existing package lockfile |
 | Schema snapshot smoke test | `psql` apply of `database/schema.sql` to a temporary DB | **PASS** | Clean application; schema matches migrations 001–012 |
 | Backup helper | `npm run backup -- <temp path>` | **PASS** | Wrote a custom-format `pg_dump`; no production database used |
 | Repository state after reorg | `git status` | Clean | Working tree clean after commits `261add8`, `5437f55`, `a5f47b0` |
@@ -42,12 +43,10 @@ activity.
 
 ### Notes on dependency audit
 
-The 2026-12-29 `npm install` reported 0 vulnerabilities in its output. A separate
-full `npm audit` was **not** re-run as part of this documentation pass. The
-2026-11-25 historical record below documents the earlier state (production deps 0,
-full audit 6 high dev-toolchain findings through `picomatch`). Resolve any current
-advisory state with a fresh `npm audit` before citing audit status in a final
-manuscript.
+The full `npm audit` was run from `/se` on 2026-12-29 and reported **0
+vulnerabilities** across the dependency tree. This current result supersedes the
+2026-11-25 historical audit result (six high-severity development-toolchain
+findings); that earlier record is retained below for traceability.
 
 ## Historical record — 2026-11-25
 

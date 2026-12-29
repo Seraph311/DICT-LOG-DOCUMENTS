@@ -11,16 +11,16 @@ This means there are no visitor usability ratings, satisfaction scores, intervie
 notes, or complaint records about the web application to report. Do not cite the
 CSM responses as visitor feedback on the prototype: the CSM is the office's client
 satisfaction instrument, and the deployment's CSM response count is not recorded in
-either repository (the local development database contains synthetic seed data, not
-deployment evidence).
+the repositories. The separate locally hosted deployment database is documented in
+[`../10_deployment/deployment_record.md`](../10_deployment/deployment_record.md);
+its visitor-log count does not establish a CSM response count.
 
 - TODO: If visitor evaluation is required by the course, record the evaluation plan,
   participants/recruitment, consent process, instrument, and results separately (to
   be supplied by the team). Label it clearly as a new evaluation, not as feedback
   collected during the 2026 deployment.
 - TODO: Confirm whether any CSM responses were collected during the deployment and,
-  if so, record only aggregate counts from the deployment database
-  ([related deployment query](../10_deployment/deployment_record.md#exact-deployment-visitor-count)).
+  if so, record only aggregate counts from the deployment database.
 
 ## Who used the system during deployment
 
