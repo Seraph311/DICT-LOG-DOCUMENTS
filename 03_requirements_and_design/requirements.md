@@ -97,8 +97,8 @@ or **Not implemented**.
 - `visitor_logs` requires `time_out >= time_in` when both are set.
 - One active (non-voided) visitor row is not deduplicated by the database; duplicate
   detection applies only to CSV import.
-- CSM response count is independent from visitor logs; the public checkout creates
-  one survey row per completed visit but the schema does not store the link.
+- Public checkout creates a survey row per completed visit, but the schema does
+  not store a link between the survey and visitor log.
 
 ## Acceptance criteria traceability
 

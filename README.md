@@ -16,8 +16,8 @@ replacement of DICT's system. The DICT logsheet remained the official record. Se
 > **Documentation rule used throughout this repository:** only facts observable in
 > the source code, database schema/migrations, tests, git history, or explicitly
 > supplied by the project team are recorded as facts. Missing information is marked
-> `TODO:` with the person or role expected to supply it. See the consolidated
-> [`TODO.md`](TODO.md). Trial visitor data is stored in the locally hosted
+> `TODO:` with the person or role expected to supply it. Trial visitor data is
+> stored in the locally hosted
 > PostgreSQL database and is not included in either repository. No `.env` values,
 > passwords, or real personal information are included in source-controlled
 > examples; source fixtures are synthetic.
@@ -42,7 +42,6 @@ branch `main`, commit `a5f47b0` (57 commits in total at that time).
 | [`11_feedback/`](11_feedback/README.md) | Stakeholder feedback and visitor-feedback status |
 | [`12_issues_and_improvements/`](12_issues_and_improvements/README.md) | Known issues, recommendations, and conclusion |
 | [`assets/`](assets/README.md) | Diagrams and local prototype captures (not deployment evidence) |
-| [`TODO.md`](TODO.md) | All remaining TODOs grouped by the input needed |
 
 ## 22-section capstone documentation outline
 
@@ -52,7 +51,7 @@ the TODOs for information only the team can supply.
 
 | No. | Section | Primary files |
 | --- | --- | --- |
-| 1 | Project title, team, and document control | [`README.md`](README.md), [`TODO.md`](TODO.md) |
+| 1 | Project title, team, and document control | [`README.md`](README.md), [`12_issues_and_improvements/appendices_and_document_control.md`](12_issues_and_improvements/appendices_and_document_control.md) |
 | 2 | Background and context | [`01_project_background/project_background.md`](01_project_background/project_background.md) |
 | 3 | Objectives | [`01_project_background/objectives_scope.md`](01_project_background/objectives_scope.md) |
 | 4 | Scope and limitations | [`01_project_background/objectives_scope.md`](01_project_background/objectives_scope.md) |

@@ -8,20 +8,13 @@ the system**; a DICT employee performed the data entry after asking each visitor
 consent.
 
 This means there are no visitor usability ratings, satisfaction scores, interview
-notes, or complaint records about the web application to report. Do not cite the
-CSM responses as visitor feedback on the prototype: the CSM is the office's client
-satisfaction instrument, and the deployment's CSM response count is not recorded in
-the repositories. The separate locally hosted deployment database is documented in
-[`../10_deployment/deployment_record.md`](../10_deployment/deployment_record.md);
-its visitor-log count does not establish a CSM response count.
+notes, or complaint records about the web application to report. The CSM is the
+office's client satisfaction instrument, not an evaluation of the prototype.
 
 - TODO: If visitor evaluation is required by the course, record the evaluation plan,
   participants/recruitment, consent process, instrument, and results separately (to
   be supplied by the team). Label it clearly as a new evaluation, not as feedback
   collected during the 2026 deployment.
-- TODO: Confirm whether any CSM responses were collected during the trial and,
-  if so, record only aggregate counts from the deployment database.
-
 ## Who used the system during deployment
 
 | User group | Interaction with prototype |

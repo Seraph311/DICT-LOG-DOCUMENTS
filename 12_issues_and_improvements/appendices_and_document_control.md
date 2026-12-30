@@ -15,7 +15,6 @@ This section indexes supporting materials and records document version details.
 | G | Security and privacy details | [`../08_security_and_privacy/`](../08_security_and_privacy/README.md) |
 | H | User manuals | [`../09_manuals/`](../09_manuals/README.md) |
 | I | Deployment query and result record | [`../10_deployment/deployment_record.md`](../10_deployment/deployment_record.md) |
-| J | Consolidated TODO list | [`../TODO.md`](../TODO.md) |
 | K | Evidence/screenshot index | [`../assets/README.md`](../assets/README.md) |
 
 ## Document control

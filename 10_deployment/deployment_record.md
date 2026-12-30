@@ -12,7 +12,6 @@
 | Data-entry process | A DICT employee entered the official logsheet record. While this was happening, the project team verbally asked each visitor for consent to also record their information in the local prototype; only consented information was entered |
 | Recorded visitors | **50** records in the locally hosted `dict_logsheet` database |
 | Visitor feedback | None collected; visitors did not directly use the system (employee-mediated data entry) |
-| Source baseline relation | The last feature commit before the deployment window was `a49e147` on 2026-11-26. No feature commits exist after 2026-11-26 through the documentation baseline `a5f47b0` (2026-12-29). Whether the deployed build exactly matched `a49e147` is TODO. |
 
 ```mermaid
 timeline
@@ -64,11 +63,7 @@ screens were captured during the side-by-side trial. No user acceptance test
 records or written consent records were supplied for this documentation update;
 consent during the trial was requested verbally.
 
-- TODO: Aggregate count of visitors who declined verbal consent, if available;
-  do not include personal details.
 - TODO: Any deployment incident log or downtime notes (to be supplied by the team).
-- TODO: Exact deployed build/version/commit and environment configuration summary
-  without secrets (to be supplied by the team).
 
 ## Post-deployment status
 

@@ -64,7 +64,7 @@ new survey are:
 | Office visited/concerned | External list has 8 offices; internal list has 7 offices (see below) |
 | Comments / suggestions | Optional field in the prototype (up to 1,000 characters); whether the original Google Form had this item is not confirmed |
 | Confidentiality notice | English notice beginning "This Client Satisfaction Measurement (CSM) survey aims to track the client experience of government offices…"; the prototype also displays a Filipino version and contact points |
-| Email | Removed from the prototype CSM in migration `010_remove_csm_email.sql` and related commits. Whether the existing Google Form collected email has not been confirmed. |
+| Email | The existing Google Form collected email. It was removed from the prototype CSM in migration `010_remove_csm_email.sql` and related commits. |
 
 ### Office lists implemented in the prototype
 
@@ -90,8 +90,7 @@ validated on the server and client.
   aggregate export workflow, or legacy import tooling in the prototype's sense.
 - The old data-entry flow reportedly required an extra click outside a text box
   before saving, adding friction.
-- Email collection in the CSM (if present in the old form) is unnecessary for the
-  survey's purpose; the prototype explicitly removed email.
+- Email collection in the existing CSM was removed from the prototype.
 
 ## How the prototype maps to the existing system
 

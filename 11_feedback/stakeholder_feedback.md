@@ -16,15 +16,6 @@ No problems were raised about other features.
 No verbatim transcript, audio recording, or written feedback form is stored in
 either repository.
 
-## Feedback metadata (not provided)
-
-- TODO: Date feedback was received (to be supplied by the team).
-- TODO: Name of the stakeholder/person who gave the feedback (to be supplied by the team; include only with permission).
-- TODO: Position/role and office (to be supplied by the team).
-- TODO: How the feedback was obtained (meeting, interview, informal conversation, demonstration, form) (to be supplied by the team).
-- TODO: Whether the feedback was given during or after the November 26 – December 13, 2026 trial (to be supplied by the team).
-- TODO: Names/roles of team members who received the feedback (to be supplied by the team).
-
 ## Disposition in the source code
 
 As of the documentation baseline `a5f47b0` (2026-12-29):
