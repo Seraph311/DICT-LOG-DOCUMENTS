@@ -15,9 +15,8 @@ replacement of DICT's system. The DICT logsheet remained the official record. Se
 
 > **Documentation rule used throughout this repository:** only facts observable in
 > the source code, database schema/migrations, tests, git history, or explicitly
-> supplied by the project team are recorded as facts. Missing information is marked
-> `TODO:` with the person or role expected to supply it. Trial visitor data is
-> stored in the locally hosted
+> supplied by the project team are recorded as facts. Trial visitor data is stored
+> in the locally hosted
 > PostgreSQL database and is not included in either repository. No `.env` values,
 > passwords, or real personal information are included in source-controlled
 > examples; source fixtures are synthetic.
@@ -46,8 +45,7 @@ branch `main`, commit `a5f47b0` (57 commits in total at that time).
 ## 22-section capstone documentation outline
 
 The following 22-section outline is the documentation index for this repository.
-Each section points to the files that contain the current evidence-based content and
-the TODOs for information only the team can supply.
+Each section points to the files that contain the current evidence-based content.
 
 | No. | Section | Primary files |
 | --- | --- | --- |

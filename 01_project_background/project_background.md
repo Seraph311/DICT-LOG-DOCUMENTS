@@ -85,4 +85,4 @@ tests, package manifests, and git history. It deliberately distinguishes:
 
 - **Implemented and verified** behavior.
 - **Implemented but not verified in this documentation pass** (if any).
-- **Not implemented** or unverified operational details, marked `TODO:`.
+- **Not implemented** behavior and operational limitations.

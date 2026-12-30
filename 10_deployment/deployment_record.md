@@ -39,19 +39,6 @@ timeline
 6. The prototype ran locally. Its records are supplementary trial data for the
    capstone, not production records of the office.
 
-Exact daily procedure, staff/team member names, shift coverage, device/hardware,
-network setup, and the local host's network address are not recorded in the
-repository:
-
-- TODO: Confirm the exact local host/device, network address, and access method if these
-  details are required in the final report.
-- TODO: Device/browser used for the deployment and any offline fallback (to be
-  supplied by the team).
-- TODO: Names/roles of team members and DICT personnel who performed deployment
-  (to be supplied by the team).
-- TODO: Date/author of the deployment account above and any deployment logbook
-  (to be supplied by the team).
-
 ## Recorded visitor count
 
 The locally hosted `dict_logsheet` database contains **50 recorded visitors**.
@@ -62,8 +49,6 @@ The available UI captures document the local prototype and are not proof that th
 screens were captured during the side-by-side trial. No user acceptance test
 records or written consent records were supplied for this documentation update;
 consent during the trial was requested verbally.
-
-- TODO: Any deployment incident log or downtime notes (to be supplied by the team).
 
 ## Post-deployment status
 

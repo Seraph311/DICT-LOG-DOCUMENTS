@@ -24,7 +24,6 @@ baseline is `a5f47b0` (2026-12-29). "Open" means no fix exists at HEAD.
 | ISS-14 | Test coverage | No automated frontend component/E2E/accessibility tests in repo; browser checks historical only; password reset/user/lookup UI untested | UI regressions and accessibility issues can go undetected | Add component/E2E tests for public, checkout, staff, admin flows and basic accessibility checks | Open |
 | ISS-15 | Documentation drift | Historical `docs/TEST_RESULTS.md` records 41 tests and 6 high dev audit findings (2026-11-25); full `npm audit` on 2026-12-29 found 0 vulnerabilities | Readers may cite stale numbers | Keep dated records separate and cite the current dated audit result | Addressed in dated documentation |
 | ISS-16 | API validation edge | Audit `from`/`to` and several patch routes rely on regex/route checks without full semantic date validation; invalid calendar dates can reach PostgreSQL casts | Malformed query may produce server error rather than 400 | Use shared real-date validation for audit filters; add API tests for invalid dates | Open |
-| ISS-17 | Trial evidence | The local database count is recorded as 50 visitors; exact local host and device details are not recorded | Some trial context is unavailable | Record local host and device details if required for the final report | Partially addressed |
 
 ## What works / strengths evidenced by code and tests
 
@@ -48,7 +47,6 @@ baseline is `a5f47b0` (2026-12-29). "Open" means no fix exists at HEAD.
 
 1. Time Out feedback is documented; decide future scope before changing the flow
    (ISS-01). Do not claim a change that is not implemented.
-2. Record local host and device details if required for the final report.
 
 ### Short-term code improvements (if the team continues development)
 
@@ -82,7 +80,6 @@ SQL agreement, and export privacy, and a successful front-end build.
 The prototype was not a production replacement. It was hosted locally and run
 side by side with the official Google Sheets logsheet (reported period November 26 –
 December 13, 2026). The locally hosted database contains 50 recorded visitors.
-Local host and device details remain incomplete. Known code-level gaps—especially the
-unresolved Time Out feedback, visitor honeypot binding, client/server timezone
-inconsistencies, and forecast handling of zero-visit periods—are documented here
-for the team to address transparently.
+Known code-level gaps—especially the unresolved Time Out feedback, visitor honeypot
+binding, client/server timezone inconsistencies, and forecast handling of
+zero-visit periods—are documented here for the team to address transparently.

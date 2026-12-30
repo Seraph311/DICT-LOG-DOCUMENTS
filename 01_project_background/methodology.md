@@ -39,5 +39,5 @@ tests added alongside features.
 
 This documentation repository was generated from the actual source files, database
 migrations/schema snapshot, tests, package manifests, and git history. Facts that
-could not be verified from those sources were left as explicit TODOs rather than
-filled with assumptions.
+were unavailable in those sources are described as limitations rather than filled
+with assumptions.

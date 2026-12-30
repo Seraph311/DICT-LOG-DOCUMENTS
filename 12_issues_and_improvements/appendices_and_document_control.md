@@ -15,18 +15,13 @@ This section indexes supporting materials and records document version details.
 | G | Security and privacy details | [`../08_security_and_privacy/`](../08_security_and_privacy/README.md) |
 | H | User manuals | [`../09_manuals/`](../09_manuals/README.md) |
 | I | Deployment query and result record | [`../10_deployment/deployment_record.md`](../10_deployment/deployment_record.md) |
-| K | Evidence/screenshot index | [`../assets/README.md`](../assets/README.md) |
+| J | Evidence/screenshot index | [`../assets/README.md`](../assets/README.md) |
 
 ## Document control
 
 | Version | Date | Author | Change |
 | --- | --- | --- | --- |
-| 1.0 | 2026-12-29 | Documentation prepared from repository at `a5f47b0` | Initial documentation repository: background, existing system, requirements/design, database, API/forecast, implementation status, testing, security/privacy, manuals, deployment record, feedback, issues, appendices, TODO list |
-
-Open document-control fields:
-
-- TODO: Version/change log entries for future revisions (to be maintained by the team).
-- TODO: Course and institution details (to be supplied by the team, if required).
+| 1.0 | 2026-12-29 | Documentation prepared from repository at `a5f47b0` | Initial documentation repository: background, existing system, requirements/design, database, API/forecast, implementation status, testing, security/privacy, manuals, deployment record, feedback, issues, appendices |
 
 ## Source repository baseline
 
@@ -34,4 +29,3 @@ Open document-control fields:
 - Baseline commit: `a5f47b0` (`docs: document forecast, validation, roles, audit, and checkout logic`), 2026-12-29.
 - Total commits at baseline: 57.
 - Recent commits: `261add8` repository reorganization; `5437f55` README/env/docs pointer; `a5f47b0` non-behavioral comments.
-- Documentation repository remote: TODO (if the team publishes `se_doc` to GitHub, add remote URL and commit hash).

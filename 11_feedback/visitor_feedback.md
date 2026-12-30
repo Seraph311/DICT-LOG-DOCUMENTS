@@ -11,10 +11,6 @@ This means there are no visitor usability ratings, satisfaction scores, intervie
 notes, or complaint records about the web application to report. The CSM is the
 office's client satisfaction instrument, not an evaluation of the prototype.
 
-- TODO: If visitor evaluation is required by the course, record the evaluation plan,
-  participants/recruitment, consent process, instrument, and results separately (to
-  be supplied by the team). Label it clearly as a new evaluation, not as feedback
-  collected during the 2026 deployment.
 ## Who used the system during deployment
 
 | User group | Interaction with prototype |

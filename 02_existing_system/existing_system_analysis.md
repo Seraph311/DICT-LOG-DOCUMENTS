@@ -62,7 +62,7 @@ new survey are:
 | Region of residence | 17 Philippine regions: NCR, CAR, Region I–XIII, BARMM, and the named regions implemented in the prototype |
 | Type of service | `External/Serbisyong Panlabas` or `Internal/Serbisyong Panloob` |
 | Office visited/concerned | External list has 8 offices; internal list has 7 offices (see below) |
-| Comments / suggestions | Optional field in the prototype (up to 1,000 characters); whether the original Google Form had this item is not confirmed |
+| Comments / suggestions | Optional field in the prototype (up to 1,000 characters) |
 | Confidentiality notice | English notice beginning "This Client Satisfaction Measurement (CSM) survey aims to track the client experience of government offices…"; the prototype also displays a Filipino version and contact points |
 | Email | The existing Google Form collected email. It was removed from the prototype CSM in migration `010_remove_csm_email.sql` and related commits. |
 
