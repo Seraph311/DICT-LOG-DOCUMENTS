@@ -4,12 +4,12 @@
 
 | Item | Recorded fact |
 | --- | --- |
-| Deployment type | **Side-by-side** with the existing DICT Google Sheets logsheet; **not** a replacement of DICT's production system |
+| Trial type | **Local side-by-side trial** with the existing DICT Google Sheets logsheet; not a full production deployment or replacement of DICT's system |
 | Period | **November 26, 2026 to December 13, 2026** |
 | Hosting/data location | The application and PostgreSQL database were hosted locally for the trial; the database is named `dict_logsheet` |
-| Reason for side-by-side | The prototype could not replace DICT's production system |
+| Reason for side-by-side | The project was not authorized to replace or operate as DICT's production system |
 | Official record | DICT's existing Google Sheets logsheet remained the official record |
-| Data-entry process | A DICT employee filled out the official logsheet; while the information was being entered, the project team asked each visitor for consent to record it in the new system and entered it only when the visitor consented |
+| Data-entry process | A DICT employee entered the official logsheet record. While this was happening, the project team verbally asked each visitor for consent to also record their information in the local prototype; only consented information was entered |
 | Recorded visitors | **50** records in the locally hosted `dict_logsheet` database |
 | Visitor feedback | None collected; visitors did not directly use the system (employee-mediated data entry) |
 | Source baseline relation | The last feature commit before the deployment window was `a49e147` on 2026-11-26. No feature commits exist after 2026-11-26 through the documentation baseline `a5f47b0` (2026-12-29). Whether the deployed build exactly matched `a49e147` is TODO. |
@@ -23,7 +23,7 @@ timeline
     2026-11-23 : CSM labels/Other/comments and email removal
     2026-11-25 : Time tracking, checkout with CSM, reviewer role removal
     2026-11-26 : Tolerant one-time legacy import (last feature commit)
-    2026-11-26 to 2026-12-13 : Side-by-side deployment with Google Sheets official
+    2026-11-26 to 2026-12-13 : Local side-by-side trial; Google Sheets remained official
     2026-12-29 : Repository reorganization and documentation baseline
 ```
 
@@ -31,18 +31,20 @@ timeline
 
 1. A visitor arrives at the DICT Camarines Norte Provincial Office.
 2. A DICT employee fills out the official Google Sheets logsheet as before.
-3. While the visitor's information is being entered, the project team asks the
-   visitor for consent to record the same details in the new system.
-4. Only when the visitor consents are the details entered into the prototype.
+3. While the employee enters the visitor's information, the project team
+   verbally asks the visitor for consent to also record those details in the
+   local prototype.
+4. Only when the visitor consents does the project team also record the details
+   in the prototype.
 5. The official Google Sheets logsheet remains the authoritative record.
-6. The prototype records are considered supplementary deployment data for the
+6. The prototype ran locally. Its records are supplementary trial data for the
    capstone, not production records of the office.
 
 Exact daily procedure, staff/team member names, shift coverage, device/hardware,
 network setup, and the local host's network address are not recorded in the
 repository:
 
-- Confirm the exact local host/device, network address, and access method if these
+- TODO: Confirm the exact local host/device, network address, and access method if these
   details are required in the final report.
 - TODO: Device/browser used for the deployment and any offline fallback (to be
   supplied by the team).
@@ -50,8 +52,6 @@ repository:
   (to be supplied by the team).
 - TODO: Date/author of the deployment account above and any deployment logbook
   (to be supplied by the team).
-- TODO: Consent recording method and aggregate count of visitors who declined
-  consent (no personal details).
 
 ## Recorded visitor count
 
@@ -60,12 +60,12 @@ The locally hosted `dict_logsheet` database contains **50 recorded visitors**.
 ## Deployment evidence
 
 The available UI captures document the local prototype and are not proof that those
-screens were captured during the side-by-side trial. Signed forms, DICT approval
-letters, user acceptance test records, and consent records were not supplied for
-this documentation update.
+screens were captured during the side-by-side trial. No user acceptance test
+records or written consent records were supplied for this documentation update;
+consent during the trial was requested verbally.
 
-- TODO: Consent records summary (procedure and aggregate counts, not personal
-  details) (to be supplied by the team).
+- TODO: Aggregate count of visitors who declined verbal consent, if available;
+  do not include personal details.
 - TODO: Any deployment incident log or downtime notes (to be supplied by the team).
 - TODO: Exact deployed build/version/commit and environment configuration summary
   without secrets (to be supplied by the team).
@@ -105,9 +105,8 @@ the side-by-side deployment.
   Vite dev proxy assumes same-origin `/api`.
 - **Rate limits:** the current implementation uses the default in-memory store; for
   multiple API processes, configure a shared rate-limit store (not implemented).
-- **Data and privacy:** obtain any required DICT approvals and privacy review,
-  prepare a consent/privacy notice for direct public use, and define retention,
-  backup, and access procedures before handling real records. See
-  [`../08_security_and_privacy/privacy_and_consent.md`](../08_security_and_privacy/privacy_and_consent.md).
+- **Data handling:** prepare an appropriate notice for any future direct-public
+  use, and define retention, backup, and access procedures before handling real
+  records.
 - **Monitoring:** none is configured; add health checks (`GET /api/health` exists),
   logging, and backup verification before production use.

@@ -1,27 +1,6 @@
-# References, Appendices, and Document Control
+# Appendices and Document Control
 
-## References (repository evidence)
-
-No external literature, standards, or web citations are stored in the source
-repository. The following local sources were used to produce this documentation:
-
-| Ref | Source | Use |
-| --- | --- | --- |
-| R1 | `se/README.md` | Project overview, setup, scripts, deployment notes, privacy note, team/license TODOs |
-| R2 | `se/AGENTS.md` | Existing-system fields, roles, rules, architecture intent |
-| R3 | `se/package.json`, `se/backend/package.json`, `se/frontend/package.json`, `package-lock.json` | Declared and resolved dependency versions, workspace scripts |
-| R4 | `se/database/migrations/001`–`012` and `se/database/schema.sql` | Final database schema, constraints, migration history |
-| R5 | `se/database/seeds/seed.js` | Synthetic seed data and demo accounts |
-| R6 | `se/backend/src/routes/*.js`, `validation/*.js`, `middleware/auth.js`, `lib/audit.js`, `forecast.js`, `import/*.js` | Implemented behavior, API contract, forecast algorithm, security controls |
-| R7 | `se/frontend/src/App.jsx`, `pages/*.jsx`, `components/*.jsx`, `lib/*.js` | UI routes, flows, client validation and issues |
-| R8 | `se/tests/app.test.js`, `se/tests/run-tests.js`, `se/tests/verification/*`, `se/tests/fixtures/sample-data/` | Test coverage, verification procedures, synthetic fixtures |
-| R9 | `se/docs/TEST_RESULTS.md` | Historical record dated 2026-11-25 (41 tests, historical metrics and audit findings) |
-| R10 | Source git history on `main` (57 commits at baseline `a5f47b0`) | Feature timeline, deployment-relevant dates, absence of post-2026-11-26 feature changes |
-| R11 | Team-provided project facts carried in the documentation brief | Existing system description, deployment dates/process/consent, stakeholder feedback, requirement to document truthfully |
-
-- TODO: Formal references/literature review and citation style required by the
-  course (to be supplied by the team). Do not add citations that were not actually
-  used/read.
+This section indexes supporting materials and records document version details.
 
 ## Appendices
 
@@ -47,9 +26,8 @@ repository. The following local sources were used to produce this documentation:
 
 Open document-control fields:
 
-- TODO: Team member names and documentation responsibilities (to be supplied by the team).
-- TODO: Adviser/course/institution and submission date (to be supplied by the team).
 - TODO: Version/change log entries for future revisions (to be maintained by the team).
+- TODO: Course and institution details (to be supplied by the team, if required).
 
 ## Source repository baseline
 

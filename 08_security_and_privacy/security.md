@@ -124,8 +124,10 @@ certification.
   backup helper exists.
 - No monitoring, alerting, or centralized log management.
 - No formal threat model, penetration test, or security sign-off in the repository.
-- Consent and privacy notices are not enforced by a UI checkbox; see
-  [`privacy_and_consent.md`](privacy_and_consent.md).
+- Public forms do not enforce a consent step in the UI. During the local
+  side-by-side trial, the project team reports asking visitors verbally before
+  entering their information in the prototype; see the
+  [`deployment record`](../10_deployment/deployment_record.md).
 - Sensitive personal data (visitor names and contact numbers) is shown to staff in
   the visitor log as required for operations; UI access is role-restricted but
   shared-workstation safeguards are not specified.

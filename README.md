@@ -1,16 +1,16 @@
-# DICT Camarines Norte Logsheet Web Application — Documentation Repository
+# DICT Logsheet Web Application: Modernizing the Google Sheets-Based Visitor Logging System with an Integrated Online Client Satisfaction Measurement (OCSM) Module and Analytics Dashboard
 
-This repository contains the project documentation for the academic capstone
-**DICT Camarines Norte — Logsheet Web Application**. The working source code lives
-in the sibling repository [`../se`](../se/README.md) (GitHub remote
+This is the documentation repository for the DICT Camarines Norte academic
+capstone. The working source code lives in the sibling repository
+[`../se`](../se/README.md) (GitHub remote
 `git@github.com:Seraph311/DICT-LOG.git`).
 
 The application is a prototype that combines the office's Google Sheets visitor
 logsheet and its separate Google Form, **DICT Online Client Satisfaction
 Measurement (CSM)**, into one React + Express + PostgreSQL system. It was run
 **side by side** with the existing Google Sheets logsheet from **November 26, 2026
-to December 13, 2026**; it did not replace DICT's production system, and the DICT
-logsheet remained the official record. See
+to December 13, 2026** as a local trial, not a production deployment or
+replacement of DICT's system. The DICT logsheet remained the official record. See
 [`10_deployment/deployment_record.md`](10_deployment/deployment_record.md).
 
 > **Documentation rule used throughout this repository:** only facts observable in
@@ -36,9 +36,9 @@ branch `main`, commit `a5f47b0` (57 commits in total at that time).
 | [`05_technology/`](05_technology/README.md) | Technology stack, API reference, and forecast algorithm |
 | [`06_implementation/`](06_implementation/README.md) | Implemented modules, status, and known code gaps |
 | [`07_testing/`](07_testing/README.md) | Test plan, test coverage, and dated results |
-| [`08_security_and_privacy/`](08_security_and_privacy/README.md) | Security controls, privacy design, and deployment consent process |
+| [`08_security_and_privacy/`](08_security_and_privacy/README.md) | Security controls and privacy-related technical limitations |
 | [`09_manuals/`](09_manuals/README.md) | Public visitor, front desk, administrator, and developer guides |
-| [`10_deployment/`](10_deployment/README.md) | Side-by-side local deployment record and database aggregates |
+| [`10_deployment/`](10_deployment/README.md) | Local side-by-side trial record and database aggregates |
 | [`11_feedback/`](11_feedback/README.md) | Stakeholder feedback and visitor-feedback status |
 | [`12_issues_and_improvements/`](12_issues_and_improvements/README.md) | Known issues, recommendations, and conclusion |
 | [`assets/`](assets/README.md) | Diagrams and local prototype captures (not deployment evidence) |
@@ -68,12 +68,12 @@ the TODOs for information only the team can supply.
 | 14 | Implementation status | [`06_implementation/implementation_status.md`](06_implementation/implementation_status.md) |
 | 15 | Testing and results | [`07_testing/test_plan.md`](07_testing/test_plan.md), [`07_testing/test_cases.md`](07_testing/test_cases.md), [`07_testing/test_results.md`](07_testing/test_results.md) |
 | 16 | Security | [`08_security_and_privacy/security.md`](08_security_and_privacy/security.md) |
-| 17 | Privacy, consent, and data handling | [`08_security_and_privacy/privacy_and_consent.md`](08_security_and_privacy/privacy_and_consent.md) |
+| 17 | Privacy and data handling | [`08_security_and_privacy/security.md`](08_security_and_privacy/security.md), [`10_deployment/deployment_record.md`](10_deployment/deployment_record.md) |
 | 18 | User manuals | [`09_manuals/`](09_manuals/README.md) |
 | 19 | Deployment record | [`10_deployment/deployment_record.md`](10_deployment/deployment_record.md) |
 | 20 | Feedback | [`11_feedback/stakeholder_feedback.md`](11_feedback/stakeholder_feedback.md), [`11_feedback/visitor_feedback.md`](11_feedback/visitor_feedback.md) |
 | 21 | Issues, recommendations, and conclusion | [`12_issues_and_improvements/issues_and_recommendations.md`](12_issues_and_improvements/issues_and_recommendations.md) |
-| 22 | References, appendices, and document control | [`12_issues_and_improvements/references_and_appendices.md`](12_issues_and_improvements/references_and_appendices.md), [`assets/README.md`](assets/README.md) |
+| 22 | Appendices and document control | [`12_issues_and_improvements/appendices_and_document_control.md`](12_issues_and_improvements/appendices_and_document_control.md), [`assets/README.md`](assets/README.md) |
 
 ## Quick facts
 
@@ -85,7 +85,8 @@ the TODOs for information only the team can supply.
   httpOnly cookie authentication, bcrypt, Recharts, PDFKit.
 - **Roles:** public visitor (write-only Time In, Time Out with CSM, standalone CSM),
   `front_desk`, and `administrator`.
-- **Side-by-side local deployment:** November 26, 2026 to December 13, 2026; DICT's
+- **Side-by-side local trial (not a production deployment):** November 26, 2026 to
+  December 13, 2026; DICT's
   Google Sheets logsheet remained the official record. The locally hosted
   `dict_logsheet` database contains **50 recorded visitors**
   ([deployment record](10_deployment/deployment_record.md)).

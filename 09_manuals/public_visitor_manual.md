@@ -3,7 +3,8 @@
 ## Opening the system
 
 Open the application URL in a browser. During development this is
-`http://localhost:5173/`; the deployed URL is TODO (to be supplied by the team).
+`http://localhost:5173/`. No public production URL was used for the local
+side-by-side trial.
 No account is needed for Time In, Time Out, or the satisfaction survey.
 
 The landing page shows two choices: **Time In (log my visit)** and
@@ -88,5 +89,4 @@ survey, the confirmation also shows the recorded time out in Asia/Manila time.
 
 Your visitor entry contains your name and contact number. These are available to
 authorized office staff. The CSM survey is separate and does not store your name,
-contact number, or a link to your visitor log row. See
-[`../08_security_and_privacy/privacy_and_consent.md`](../08_security_and_privacy/privacy_and_consent.md).
+contact number, or a link to your visitor log row.

@@ -2,15 +2,16 @@
 
 ## Feedback received
 
-The following three points are the stakeholder feedback supplied to the project
-team. They are recorded without embellishment:
+The following feedback about the Time Out feature was supplied to the project
+team. It is recorded without embellishment:
 
 1. **Time Out is not needed.** The stakeholder said time-out is not needed because
    one visitor enters and leaves before the next visitor.
 2. **Time Out is unnecessarily complex.** The stakeholder said time-out is
    unnecessarily complex because the user must enter their name and contact number
    again.
-3. **No other feature problems.** No problems were raised about the other features.
+
+No problems were raised about other features.
 
 No verbatim transcript, audio recording, or written feedback form is stored in
 either repository.
@@ -21,7 +22,7 @@ either repository.
 - TODO: Name of the stakeholder/person who gave the feedback (to be supplied by the team; include only with permission).
 - TODO: Position/role and office (to be supplied by the team).
 - TODO: How the feedback was obtained (meeting, interview, informal conversation, demonstration, form) (to be supplied by the team).
-- TODO: Whether the feedback was given during or after the November 26 – December 13, 2026 deployment (to be supplied by the team).
+- TODO: Whether the feedback was given during or after the November 26 – December 13, 2026 trial (to be supplied by the team).
 - TODO: Names/roles of team members who received the feedback (to be supplied by the team).
 
 ## Disposition in the source code
@@ -36,20 +37,12 @@ As of the documentation baseline `a5f47b0` (2026-12-29):
 - There are no feature commits after 2026-11-26. The 2026-12-29 commits only
   reorganized folders, updated README/environment example/documentation pointers,
   and added non-behavioral comments.
-- Therefore, **the Time Out feedback has not been implemented in the repository at
-  HEAD**. Whether the team decided not to change it, planned to change it after the
-  documentation pass, or had a different deployed variant is not recorded.
+- The team reports that **the Time Out feedback was not implemented because there
+  was not enough time to change the feature**. The source at HEAD therefore still
+  has the original flow.
 
-- TODO: Team's decision on the Time Out feedback (remove Time Out, simplify it, keep
-  it as is, or other) and the rationale (to be supplied by the team).
-- TODO: If the team implemented or plans a change, record the branch/commit/date and
-  revised behavior (to be supplied by the team). Do not claim a change that is not
-  in the source repository.
-- TODO: If the decision affects the requirement that public Time Out requires a CSM
-  survey, record the approved rule change; the current code and tests enforce CSM
-  before public Time Out.
-- TODO: Any response communicated back to the stakeholder (to be supplied by the
-  team).
+No future change to the Time Out feature is recorded. Any future scope or
+implementation change should be documented before it is represented as completed.
 
 ## Relationship to the existing system and requirements
 

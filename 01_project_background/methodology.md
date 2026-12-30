@@ -2,13 +2,8 @@
 
 ## What is documented in the repository
 
-The source repository does **not** contain a formal methodology chapter, software
-development lifecycle statement, or team process document. The methodology below
-therefore describes only what can be observed from the repository history and
-artifacts; the formal methodology label (for example, Agile, iterative, or
-prototyping) is marked `TODO`.
-
-- TODO: Formal methodology and justification (to be supplied by the team/adviser).
+This document records only the development and verification activities observable
+in the source repository. It does not assign a formal methodology label.
 
 ## Development process evidenced by git history
 
@@ -26,8 +21,7 @@ were incremental feature commits:
 | 2026-12-29 | Repository reorganization and documentation-only changes (no feature logic changes) |
 
 This pattern is consistent with incremental, feature-by-feature development with
-tests added alongside features, but the team's own methodology label and process
-description are still needed.
+tests added alongside features.
 
 ## Verification approach evidenced by the repository
 
@@ -40,19 +34,6 @@ description are still needed.
 | Synthetic CSV fixtures | `se/tests/fixtures/sample-data/` |
 | Historical verification record | `se/docs/TEST_RESULTS.md` dated 2026-11-25 |
 | Current verification record | [`../07_testing/test_results.md`](../07_testing/test_results.md) dated 2026-12-29 |
-
-## Data gathering and requirements sources
-
-The repository shows that the implemented fields and behaviors came from the
-existing Google Sheets/Google Form process and project team notes. No interview
-transcripts, observation forms, or requirements workshop minutes are stored in the
-repository.
-
-- TODO: Describe how requirements were gathered from DICT (interviews, observation,
-  document review), including dates and participants, if this is required by the
-  course (to be supplied by the team).
-- TODO: Stakeholder feedback date, participant, position, and collection method
-  ([`../11_feedback/stakeholder_feedback.md`](../11_feedback/stakeholder_feedback.md)).
 
 ## Documentation method
 

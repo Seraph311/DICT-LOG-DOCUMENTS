@@ -62,9 +62,9 @@ new survey are:
 | Region of residence | 17 Philippine regions: NCR, CAR, Region I–XIII, BARMM, and the named regions implemented in the prototype |
 | Type of service | `External/Serbisyong Panlabas` or `Internal/Serbisyong Panloob` |
 | Office visited/concerned | External list has 8 offices; internal list has 7 offices (see below) |
-| Comments / suggestions | Added in the prototype (up to 1,000 characters); whether the original Google Form already had a comment item is TODO to verify |
+| Comments / suggestions | Optional field in the prototype (up to 1,000 characters); whether the original Google Form had this item is not confirmed |
 | Confidentiality notice | English notice beginning "This Client Satisfaction Measurement (CSM) survey aims to track the client experience of government offices…"; the prototype also displays a Filipino version and contact points |
-| Email | Removed from the prototype CSM in migration `010_remove_csm_email.sql` and related commits. Whether the existing Google Form collected email is not verified in the repository; TODO confirm. |
+| Email | Removed from the prototype CSM in migration `010_remove_csm_email.sql` and related commits. Whether the existing Google Form collected email has not been confirmed. |
 
 ### Office lists implemented in the prototype
 
@@ -73,9 +73,9 @@ new survey are:
 | External/Serbisyong Panlabas | Cybersecurity Bureau; Government Digital Transformation Bureau; ICT Literacy and Competency Development Bureau; Infostructure Management Bureau; Legal Service (External); Postal Regulation Division; Regional Office (External); Consumer Complaint Center |
 | Internal/Serbisyong Panloob | Administrative Service; Central Receiving and Releasing Unit; Finance Service; Legal Service (Internal); Management Information Systems Service; Procurement Service; Regional Offices (Internal) |
 
-These lists are seeded into the `offices` lookup table and validated on the server
-and client. The actual list in the existing Google Form is not stored in the
-repository; TODO verify any differences.
+The team confirmed that these are the actual office lists in the existing Google
+Form. They are also seeded into the prototype's `offices` lookup table and
+validated on the server and client.
 
 ## Limitations of the existing system (as documented in project notes)
 

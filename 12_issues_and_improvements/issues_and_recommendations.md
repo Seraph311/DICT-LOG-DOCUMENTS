@@ -8,7 +8,7 @@ baseline is `a5f47b0` (2026-12-29). "Open" means no fix exists at HEAD.
 
 | ID | Area | Issue / evidence | Effect | Recommendation | Status |
 | --- | --- | --- | --- | --- | --- |
-| ISS-01 | Requirements / stakeholder | Stakeholder said Time Out is not needed and is unnecessarily complex; source at HEAD still requires name + contact number + CSM for public Time Out | Requested simplification not delivered; behavior may not match stakeholder expectation | Obtain explicit decision; if removing/simplifying Time Out, update requirement, UI, API, schema migration, and tests (including checkout/data-integrity tests) as one deliberate change | Open; decision TODO |
+| ISS-01 | Requirements / stakeholder | Stakeholder said Time Out is not needed and is unnecessarily complex; source at HEAD still requires name + contact number + CSM for public Time Out | Requested simplification not implemented because the team did not have time to change it; behavior may not match stakeholder expectation | If the feature is revisited, decide and document scope first; update requirement, UI, API, schema migration, and tests together | Open; feedback documented, no code change |
 | ISS-02 | Security / UI | Visitor honeypot input in `VisitorForm.jsx` is uncontrolled and payload hardcodes `website: ''` | UI honeypot does not capture bot-filled value; server-side honeypot still validates direct API requests, CSM honeypot is controlled | Bind the input to state or read it from the form and send its value; add a UI/E2E test | Open |
 | ISS-03 | Validation / timezone | Client `todayISO()` in `frontend/src/lib/csm.js` and `DashboardPage.currentMonth()` use UTC `toISOString()`, while server uses Asia/Manila | Default CSM date/summary month can be off around Manila midnight (00:00–08:00 local); client CSM validator lacks future-date check (server rejects) | Centralize Asia/Manila date helpers on the client; mirror server date checks | Open |
 | ISS-04 | Seed / timezone | `seed.js` calls local `setHours(0,0,0,0)` and local date methods after building an Asia/Manila date string | Seed dates/forecast data can shift on non-Manila host timezones | Build dates using explicit UTC/Asia-Manila arithmetic; add a seed determinism check | Open |
@@ -19,12 +19,12 @@ baseline is `a5f47b0` (2026-12-29). "Open" means no fix exists at HEAD.
 | ISS-09 | Session security | Password reset updates hash but existing JWT cookie remains valid until 8-hour expiry; `requireAuth` does not check a password/token version | A compromised session survives password reset unless the account is deactivated | Add token version / password-changed-at claim or server-side session invalidation; consider shorter session lifetime | Open |
 | ISS-10 | Security / scaling | Rate limits use express-rate-limit's default in-memory store | Limits are per process, reset on restart, and do not coordinate across multiple API instances | Configure a shared store for production; document single-instance assumption otherwise | Open |
 | ISS-11 | Deployment prerequisites | No production server/TLS/Docker/CI configuration; manual backup only, no restore automation; no monitoring | Not production-ready as shipped | Add deployment/runbook automation, backup schedule/restore test, monitoring/logging | Open / future work |
-| ISS-12 | Privacy notice | No consent checkbox or visitor-log privacy notice in public visitor UI; deployment consent was manual | Future direct public use may need an on-screen notice/consent step | Confirm institutional/DICT requirement; add notice and optional consent capture if required; document retention | Open; requirement TODO |
+| ISS-12 | Privacy notice | No consent checkbox or visitor-log privacy notice in public visitor UI; trial consent was requested verbally | Future direct public use may need an on-screen notice/consent step | Determine whether a notice or consent step is needed before direct public use; document retention | Open |
 | ISS-13 | Import coverage | CSM import field list excludes `comment` | Legacy CSM comments cannot be imported through the provided tool | Add optional comment column mapping/aliases if historical comments are needed; validate privacy handling | Open |
 | ISS-14 | Test coverage | No automated frontend component/E2E/accessibility tests in repo; browser checks historical only; password reset/user/lookup UI untested | UI regressions and accessibility issues can go undetected | Add component/E2E tests for public, checkout, staff, admin flows and basic accessibility checks | Open |
 | ISS-15 | Documentation drift | Historical `docs/TEST_RESULTS.md` records 41 tests and 6 high dev audit findings (2026-11-25); full `npm audit` on 2026-12-29 found 0 vulnerabilities | Readers may cite stale numbers | Keep dated records separate and cite the current dated audit result | Addressed in dated documentation |
 | ISS-16 | API validation edge | Audit `from`/`to` and several patch routes rely on regex/route checks without full semantic date validation; invalid calendar dates can reach PostgreSQL casts | Malformed query may produce server error rather than 400 | Use shared real-date validation for audit filters; add API tests for invalid dates | Open |
-| ISS-17 | Deployment evidence | The local database count is recorded as 50 visitors; deployment URL/build, local host details, and stakeholder metadata remain incomplete | Some deployment context is unavailable | Record deployment metadata when the team can confirm it | Partially addressed |
+| ISS-17 | Deployment evidence | The local database count is recorded as 50 visitors; exact local host/build and stakeholder metadata remain incomplete | Some trial context is unavailable | Record trial metadata when the team can confirm it | Partially addressed |
 
 ## What works / strengths evidenced by code and tests
 
@@ -46,29 +46,29 @@ baseline is `a5f47b0` (2026-12-29). "Open" means no fix exists at HEAD.
 
 ### Immediate / before final manuscript or demonstration
 
-1. Resolve stakeholder Time Out feedback with an explicit documented decision
-   (ISS-01); do not claim a change that is not implemented.
+1. Time Out feedback is documented; decide future scope before changing the flow
+   (ISS-01). Do not claim a change that is not implemented.
 2. Confirm deployment host/build details and stakeholder feedback metadata.
 
 ### Short-term code improvements (if the team continues development)
 
-5. Fix the public visitor honeypot binding and add UI tests (ISS-02).
-6. Unify client date handling on Asia/Manila and add the client future-date check
+3. Fix the public visitor honeypot binding and add UI tests (ISS-02).
+4. Unify client date handling on Asia/Manila and add the client future-date check
    (ISS-03); stabilize seed date construction (ISS-04).
-7. Load purpose filter options from `/api/lookups` (ISS-05).
-8. Generate zero-filled calendar periods before forecasting and add gap tests
+5. Load purpose filter options from `/api/lookups` (ISS-05).
+6. Generate zero-filled calendar periods before forecasting and add gap tests
    (ISS-08).
-9. Invalidate sessions on password reset or document the limitation; add shared
+7. Invalidate sessions on password reset or document the limitation; add shared
    rate-limit store if multi-instance (ISS-09, ISS-10).
-10. Add admin UI controls for password reset/audit pagination or explicitly
-    document API-only features; fix Forbidden page copy (ISS-06, ISS-07).
+8. Add admin UI controls for password reset/audit pagination or explicitly
+   document API-only features; fix Forbidden page copy (ISS-06, ISS-07).
 
 ### Before any production or direct-public deployment
 
-11. Define consent/privacy notice, retention/disposal, access, backup/restore, and
-    monitoring procedures (ISS-11, ISS-12).
-12. Add deployment automation/TLS/reverse-proxy configuration and security review.
-13. Add frontend/E2E/accessibility test coverage and a formal UAT with actual users.
+9. Define consent/privacy notice, retention/disposal, access, backup/restore, and
+   monitoring procedures (ISS-11, ISS-12).
+10. Add deployment automation/TLS/reverse-proxy configuration and security review.
+11. Add frontend/E2E/accessibility test coverage and a formal UAT with actual users.
 
 ## Conclusion
 
@@ -82,8 +82,8 @@ SQL agreement, and export privacy, and a successful front-end build.
 The prototype was not a production replacement. It was hosted locally and run
 side by side with the official Google Sheets logsheet (reported period November 26 –
 December 13, 2026). The locally hosted database contains 50 recorded visitors.
-Deployment host/build details, visitor feedback (none collected), and stakeholder
-feedback metadata remain incomplete. Known code-level gaps—especially the
+Deployment host/build details, CSM response count, and stakeholder feedback metadata
+remain incomplete. Known code-level gaps—especially the
 unresolved Time Out feedback, visitor honeypot binding, client/server timezone
 inconsistencies, and forecast handling of zero-visit periods—are documented here
 for the team to address transparently.

@@ -21,7 +21,7 @@ Derived from implemented code and team-provided records, the objectives are:
 | OBJ-08 | Provide a simple visitor-volume forecast with accuracy metrics | Implemented as a moving-average/seasonality model |
 | OBJ-09 | Provide aggregate-only CSV and PDF summary exports | Implemented |
 | OBJ-10 | Provide a legacy CSV import path with dry run, mapping, duplicate checks, and rejection reporting | Implemented for visitors and CSM; CSM comment mapping is not exposed |
-| OBJ-11 | Run the prototype side by side with the official Google Sheets logsheet and collect consent before entering visitor details | Performed November 26 – December 13, 2026, as reported by the team |
+| OBJ-11 | Run the prototype locally beside the official Google Sheets logsheet and obtain consent before recording visitor details | Local side-by-side trial November 26 – December 13, 2026; no production deployment or cutover |
 | OBJ-12 | Document remaining gaps, issues, and recommendations | This documentation repository |
 
 ## Scope
@@ -60,12 +60,14 @@ Derived from implemented code and team-provided records, the objectives are:
 
 ## Delimitations and limitations
 
-- The deployment was **side by side** only; the prototype did not become the
-  official system of record. The DICT Google Sheets logsheet remained official.
-- Visitors did not directly use the prototype during deployment. A DICT employee
-  asked each visitor for consent and encoded the details; this means the recorded
-  data reflects employee-mediated data entry, not a direct public self-service
-  trial.
+- The project was not authorized to replace DICT's production system. The
+  prototype was run locally beside it; the DICT Google Sheets logsheet remained
+  the official system of record.
+- Visitors did not directly use the prototype during the local trial. A DICT
+  employee entered the official logsheet information while the project team
+  verbally asked each visitor for consent to also record their information in
+  the prototype. The recorded data reflects employee-mediated entry, not a
+  direct public self-service trial.
 - The locally hosted deployment database contains 50 recorded visitors; see the
   deployment record.
 - The existing Google Sheets/Google Form files, exports, and production backups are

@@ -2,8 +2,8 @@
 
 ## Status: not collected
 
-No visitor feedback about the prototype was collected during the side-by-side
-deployment. The reason provided by the team is that **visitors did not directly use
+No visitor feedback about the prototype was collected during the local side-by-side
+trial. The reason provided by the team is that **visitors did not directly use
 the system**; a DICT employee performed the data entry after asking each visitor for
 consent.
 
@@ -19,7 +19,7 @@ its visitor-log count does not establish a CSM response count.
   participants/recruitment, consent process, instrument, and results separately (to
   be supplied by the team). Label it clearly as a new evaluation, not as feedback
   collected during the 2026 deployment.
-- TODO: Confirm whether any CSM responses were collected during the deployment and,
+- TODO: Confirm whether any CSM responses were collected during the trial and,
   if so, record only aggregate counts from the deployment database.
 
 ## Who used the system during deployment

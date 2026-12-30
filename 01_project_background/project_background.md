@@ -2,12 +2,17 @@
 
 ## Project title
 
-**DICT Camarines Norte — Logsheet Web Application** (academic capstone prototype).
+**DICT Logsheet Web Application: Modernizing the Google Sheets-Based Visitor
+Logging System with an Integrated Online Client Satisfaction Measurement (OCSM)
+Module and Analytics Dashboard** (academic capstone prototype).
 The source repository is named `dict-logsheet` (root `package.json`) and the class
 repository is `se/` (remote `git@github.com:Seraph311/DICT-LOG.git`).
 
-- TODO: Official capstone/thesis title as submitted (to be supplied by the team).
-- TODO: Group member names, roles, course, adviser, and institution (to be supplied by the team).
+**Project team:** Josiel De Rosa, Jay Ann Velasco, Aaron Murillon, Gilbert
+Quintela, Michael Salva, Jam Zabala, James Mayor, John Erick Quiozon, Kyle
+Abadeza, Mark Banal, and Rachelle Notario.
+
+**Course adviser:** Aeron Dave Enova.
 
 ## Setting
 
@@ -55,8 +60,11 @@ The prototype consolidates the workflow into one web application:
   lookup/user management, audit log, and legacy CSV import.
 
 The system was **not** connected to DICT's production systems and **did not
-replace** the official Google Sheets logsheet during the side-by-side deployment
-(November 26 – December 13, 2026). See
+replace** the official Google Sheets logsheet. It was run locally as a
+side-by-side trial from November 26 – December 13, 2026, not as a full production
+deployment. A DICT employee entered the official record; the project team
+verbally asked visitors for consent before also recording their information in
+the local prototype. See
 [`../10_deployment/deployment_record.md`](../10_deployment/deployment_record.md).
 
 ## Stakeholders
@@ -67,7 +75,7 @@ replace** the official Google Sheets logsheet during the side-by-side deployment
 | DICT employee(s) at the office | Filled the official logsheet and entered consented visitor details into the prototype during deployment | Team-provided deployment account |
 | Visitors / clients | Visitors whose details were logged; not direct users of the prototype during deployment | Team-provided deployment account |
 | Project team | Built the prototype, asked for consent during deployment, and supplied stakeholder feedback | Git history and team-provided notes |
-| Course adviser / panel | Academic evaluation | TODO: names and roles to be supplied by the team |
+| Course adviser | Academic evaluation | Aeron Dave Enova; supplied by the team |
 
 ## Context of this documentation
 
