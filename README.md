@@ -94,8 +94,3 @@ the TODOs for information only the team can supply.
   database, and the forecast/dashboard/export verification scripts passed. Details
   and the earlier 2026-11-25 record are in
   [`07_testing/test_results.md`](07_testing/test_results.md).
-
-## Known missing information
-
-Remaining deployment and machine details, stakeholder feedback metadata and the
-team's decision on the Time Out feedback are listed in [`TODO.md`](TODO.md).
